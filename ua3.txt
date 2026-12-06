@@ -1,0 +1,3 @@
+text="Enrollment refused (403)"
+text="هذه النسخة لم تعد صالحة للتسجيل. لا تستخدم التطبيق وأبلغ الفريق.&#10;This build can no longer enroll. Tell the team."
+text="OK"
