@@ -1,5 +1,6 @@
 name: emu-check
 on:
+  workflow_dispatch:
   push:
     branches: [emu-fwd]
 permissions:
